@@ -14,7 +14,7 @@
     <div class="auth-shell">
       <div class="auth-hero">
         <div class="brand">
-          <div class="logo">BC</div>
+          <div class="logo">🚬</div>
           <div>
             <h1>KapreChat</h1>
             <p>Smart Bot-Powered Messaging</p>
@@ -52,7 +52,7 @@
   <section id="chat-page" class="chat-page hidden">
     <aside class="sidebar">
       <div class="side-brand">
-        <div class="logo mini">BC</div>
+        <div class="logo mini">🚬</div>
         <div>
           <strong>KapreChat</strong>
           <span>Robot chat hub</span>
@@ -393,8 +393,16 @@
 
     async function loadUsers() {
       const res = await fetch("/api/users", {
-        headers: { Authorization: "Bearer " + token }
+          headers: {
+              Authorization: "Bearer " + token
+          }
       });
+
+      if (!res.ok) {
+          const text = await res.text();
+          console.error(text);
+          return;
+      }
 
       const data = await res.json();
       allUsers = data.users || [];
@@ -845,7 +853,9 @@
       });
     }
 
-    renderSignupAvatars();
+    document.addEventListener("DOMContentLoaded", () => {
+      renderSignupAvatars();
+    });
   </script>
 </body>
 </html>

@@ -21,17 +21,17 @@ body {
 }
 
 .orb-1 {
-  width: 350px;
-  height: 350px;
-  background: #2563eb;
+  width: 1250px;
+  height: 500px;
+  background: #828921;
   top: -100px;
   left: -100px;
 }
 
 .orb-2 {
-  width: 450px;
-  height: 450px;
-  background: #38bdf8;
+  width: 1250px;
+  height: 600px;
+  background: #828921;
   bottom: -140px;
   right: -120px;
 }
@@ -55,9 +55,9 @@ body {
   grid-template-columns: 1.12fr 0.88fr;
   gap: 22px;
   padding: 22px;
-  border: 1px solid rgba(186, 230, 253, 0.3);
+  border: 1px solid rgba(176, 207, 63, 0.3);
   border-radius: 34px;
-  background: rgba(3, 22, 52, 0.42);
+  background: rgba(59, 208, 33, 0.42);
   box-shadow: 0 28px 90px rgba(2, 12, 32, 0.36);
   backdrop-filter: blur(18px);
 }
@@ -71,7 +71,7 @@ body {
   background:
     radial-gradient(circle at 24% 16%, rgba(255, 63, 145, 0.32), transparent 31%),
     radial-gradient(circle at 86% 76%, rgba(56, 189, 248, 0.36), transparent 35%),
-    linear-gradient(135deg, rgba(8, 47, 73, 0.82), rgba(29, 78, 216, 0.44));
+    linear-gradient(135deg, rgba(193, 228, 17, 0.82), rgba(6, 214, 51, 0.44), rgba(239, 7, 7, 0.44));
   overflow: hidden;
 }
 
@@ -80,7 +80,7 @@ body {
   align-self: center;
   padding: 30px;
   border-radius: 26px;
-  background: rgba(240, 249, 255, 0.94);
+  background: linear-gradient(135deg, rgba(193, 228, 17, 0.82), rgba(6, 214, 51, 0.44), rgba(239, 7, 7, 0.44));
   backdrop-filter: blur(16px);
   box-shadow: 0 24px 80px rgba(2, 12, 32, 0.42);
   border: 1px solid rgba(255, 255, 255, 0.72);
@@ -306,7 +306,7 @@ button:hover {
   gap: 18px;
   background:
     radial-gradient(circle at 78% 18%, rgba(56, 189, 248, 0.35), transparent 34%),
-    linear-gradient(135deg, #031a3d 0%, #075ea8 44%, #0284c7 100%);
+    linear-gradient(135deg, rgba(193, 228, 17, 0.82), rgba(6, 214, 51, 0.44), rgba(239, 7, 7, 0.44));
 }
 
 .sidebar,
@@ -321,7 +321,7 @@ button:hover {
 .sidebar {
   padding: 20px;
   background:
-    linear-gradient(180deg, rgba(6, 34, 75, 0.98), rgba(3, 22, 52, 0.98)),
+    linear-gradient(135deg, rgba(193, 228, 17, 0.82), rgba(6, 214, 51, 0.44), rgba(239, 7, 7, 0.44)),
     linear-gradient(135deg, #075985, #1d4ed8);
   border-right: 1px solid rgba(125, 211, 252, 0.28);
   overflow-y: auto;
@@ -619,7 +619,7 @@ button:hover {
   overflow: hidden;
   padding: 20px;
   background:
-    linear-gradient(180deg, rgba(240, 249, 255, 0.92), rgba(219, 234, 254, 0.78)),
+    linear-gradient(135deg, rgba(193, 228, 17, 0.82), rgba(6, 214, 51, 0.44), rgba(239, 7, 7, 0.44)),
     radial-gradient(circle at 70% 12%, rgba(56, 189, 248, 0.24), transparent 32%);
 }
 
